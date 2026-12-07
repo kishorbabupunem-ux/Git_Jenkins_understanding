@@ -1,0 +1,12 @@
+{
+  "name": "Kishor",
+  "email": "kishor.qa@example.com",
+  "phone": "9146537838",
+  "address": "Hyderabad, Telangana",
+  "gender": "Male",
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  "color": "yellow",
+  "animal": "cheetah",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-09"
+}

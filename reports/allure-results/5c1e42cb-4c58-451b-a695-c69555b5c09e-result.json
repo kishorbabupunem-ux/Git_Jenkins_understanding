@@ -1,0 +1,1 @@
+{"name": "test_data_entry_form[chromium]", "status": "passed", "parameters": [{"name": "browser_name", "value": "'chromium'"}], "start": 1796549544963, "stop": 1796549564044, "uuid": "95d5d45f-3ccd-4196-b67e-42cb97fe8274", "testCaseId": "ea91d685ec890c9d1553254c95252498", "fullName": "tests.test_forms#test_data_entry_form", "titlePath": ["tests", "test_forms.py"]}
