@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Test Automation Practice – Integrated Pytest + Playwright POM
 
 This package integrates the uploaded standalone automation scripts into a Pytest/POM structure. The original standalone `sync_playwright()` browser-launch pattern is replaced with the `page` and `context` fixtures supplied by `pytest-playwright`.
@@ -96,3 +97,7 @@ allure serve reports/allure-results
 3. Some website widgets display changing values. Dynamic table assertions validate the presence and units of values rather than hard-coding transient CPU/memory readings.
 4. Confirm live DOM selectors if the website changes. The integrated suite is based on the selectors and scenarios in the uploaded scripts.
 5. `pytest.ini` cannot express JavaScript Playwright projects or CI environment conditionals directly. Browser selection, retries and worker count remain CLI options in Python Pytest.
+=======
+# Git_Jenkins_understanding
+Practical learning and hands-on implementation of Git, GitHub, and Jenkins for QA Automation. Covers Git commands, repository management, branching, merging, pull requests, Jenkins setup, Freestyle projects, Pipeline jobs, and CI/CD integration for executing Python Playwright and Pytest automation scripts.
+>>>>>>> 28856cb3ea8614a833ad7251ba1a679b611e0117
