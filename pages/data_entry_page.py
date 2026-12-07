@@ -61,3 +61,6 @@ class DataEntryPage(BasePage):
 
     def verify_result(self):
         expect(self.page.locator("#result")).to_be_visible()
+
+    def verify_result_visible(self):
+        expect(self.page.locator("#result")).to_be_visible()

@@ -14,7 +14,7 @@ def test_shadow_dom_text_input_and_checkbox(page):
 
     blog = page.locator("#shadow_host").get_by_role("link", name="Blog", exact=True)
     expect(blog).to_be_visible()
-    expect(blog).to_have_attribute("href", "https://www.pavantestingtools/")
+    expect(blog).to_have_attribute("href", "https://www.pavantestingtools.com/")
     expect(page.get_by_role("link", name="Youtube", exact=True)).to_be_visible()
 
     text_input = shadow.shadow_input()
@@ -40,11 +40,20 @@ def test_shadow_dom_file_upload(page):
     expect(upload).to_be_attached()
     expect(upload).to_be_enabled()
 
+    # Actual file location on your computer
     sample_file = (
-        Path(__file__).parents[1]
-        / "test_data"
-        / "uploads"
-        / "sample-one.txt"
+            Path(__file__).parents[1]
+            / "test_data"
+            / "uploads"
+            / "sample-one.txt"
     )
+
+    assert sample_file.exists(), f"File not found: {sample_file}"
+
+    # Upload file
     upload.set_input_files(str(sample_file))
-    expect(upload).to_have_value(r"C:\\fakepath\\sample-one.txt")
+
+    # Verify browser's file input value
+    expect(upload).to_have_value(
+        r"C:\fakepath\sample-one.txt"
+    )
