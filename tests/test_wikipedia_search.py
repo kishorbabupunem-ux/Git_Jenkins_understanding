@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.navigation_pages import WikipediaSearchPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.navigation
 def test_wikipedia_search_valid_empty_and_special_characters(page):
     page.goto("https://testautomationpractice.blogspot.com/")

@@ -5,7 +5,8 @@ from pages.browser_pages import FileUploadPage
 
 UPLOAD_DIR = Path(__file__).parents[1] / "test_data" / "uploads"
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.uploads
 def test_single_file_upload(page):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -14,7 +15,7 @@ def test_single_file_upload(page):
     result = upload.upload_single(file_path)
     assert result.strip()
 
-
+@pytest.mark.regression
 @pytest.mark.uploads
 def test_multiple_file_upload(page):
     page.goto("https://testautomationpractice.blogspot.com/")

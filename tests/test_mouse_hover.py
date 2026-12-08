@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.interaction_pages import MouseHoverPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.interactions
 def test_mouse_hover_dropdown_open_close(page):
     page.goto("https://testautomationpractice.blogspot.com/")

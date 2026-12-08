@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.widget_pages import ScrollingDropdownPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.widgets
 def test_scrolling_dropdown_and_mobile_labels(page):
     page.goto("https://testautomationpractice.blogspot.com/")

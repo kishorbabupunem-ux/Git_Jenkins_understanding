@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.navigation_pages import FooterPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.navigation
 @pytest.mark.parametrize(
     ("link_name", "expected_url"),

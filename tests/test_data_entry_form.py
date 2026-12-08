@@ -8,6 +8,7 @@ FORM_DATA = json.loads(DATA_FILE.read_text(encoding="utf-8"))
 
 
 @pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.forms
 def test_data_entry_form(page):
     form = DataEntryPage(page)

@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.widget_pages import SvgPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.widgets
 def test_svg_shapes_and_viewport(page):
     page.goto("https://testautomationpractice.blogspot.com/")

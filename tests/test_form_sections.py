@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.browser_pages import FormSectionsPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.forms
 def test_three_independent_form_sections(page):
     page.goto("https://testautomationpractice.blogspot.com/")

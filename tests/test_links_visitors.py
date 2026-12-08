@@ -3,7 +3,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.navigation_pages import LinksVisitorsPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.navigation
 def test_laptop_links_and_error_link_sections(page):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -24,7 +25,8 @@ def test_laptop_links_and_error_link_sections(page):
     for code in ["400", "401", "403", "404", "408", "500", "502", "503"]:
         expect(links.link(f"Errorcode {code}")).to_be_visible()
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.navigation
 def test_visitors_count_and_graph(page):
     page.goto("https://testautomationpractice.blogspot.com/")

@@ -3,7 +3,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.table_pages import DynamicTablePage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.tables
 def test_dynamic_web_table_data(page):
     page.goto("https://testautomationpractice.blogspot.com/")

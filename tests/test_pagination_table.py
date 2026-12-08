@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.table_pages import PaginationTablePage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.tables
 def test_pagination_table_and_product_selection(page):
     page.goto("https://testautomationpractice.blogspot.com/")

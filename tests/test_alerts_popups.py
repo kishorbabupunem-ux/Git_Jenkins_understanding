@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.browser_pages import AlertsPopupsPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.alerts
 def test_simple_confirmation_and_prompt_alerts(page):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -34,7 +35,7 @@ def test_simple_confirmation_and_prompt_alerts(page):
     prompt.click()
     expect(alerts.prompt_result()).to_contain_text("User cancelled the prompt.")
 
-
+@pytest.mark.regression
 @pytest.mark.alerts
 def test_open_and_close_new_tab(page, context):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -52,7 +53,7 @@ def test_open_and_close_new_tab(page, context):
     new_tab.close()
     expect(page).to_have_url("https://testautomationpractice.blogspot.com/")
 
-
+@pytest.mark.regression
 @pytest.mark.alerts
 def test_prompt_alert_empty_input(page):
     page.goto("https://testautomationpractice.blogspot.com/")

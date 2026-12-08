@@ -2,7 +2,8 @@ import pytest
 from playwright.sync_api import expect
 from pages.widget_pages import ShadowDomPage
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.widgets
 def test_shadow_dom_text_input_and_checkbox(page):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -28,7 +29,8 @@ def test_shadow_dom_text_input_and_checkbox(page):
     checkbox.uncheck()
     expect(checkbox).not_to_be_checked()
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.widgets
 @pytest.mark.uploads
 def test_shadow_dom_file_upload(page):

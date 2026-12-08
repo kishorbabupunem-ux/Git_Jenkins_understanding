@@ -3,6 +3,8 @@ from playwright.sync_api import expect
 from pages.interaction_pages import DoubleClickPage
 
 
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.interactions
 def test_double_click_copy_default_text(page):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -11,7 +13,8 @@ def test_double_click_copy_default_text(page):
     first, second = DoubleClickPage(page).copy_text()
     assert first == second == "Hello World!"
 
-
+@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.interactions
 def test_double_click_copy_updated_text(page):
     page.goto("https://testautomationpractice.blogspot.com/")

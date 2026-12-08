@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Pytest cache
+.pytest_cache/
+
+# Test reports
+reports/
+allure-results/
+allure-report/
+
+# Screenshots and videos
+screenshots/
+test-results/
+playwright-report/
+videos/
+
+# Trace files
+*.zip
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
